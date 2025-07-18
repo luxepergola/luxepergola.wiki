@@ -26,5 +26,6 @@ Customization is the most critical part of contemporary pergola design. You may 
 
 Luxe Pergola is distinct from other firms in that it exclusively deals with businesses, rather than individual clients. This means that every component of their plan is intended to help contractors and partners succeed. When distributors work with a manufacturer and its support team, they don't have to worry about delays or inadequate communication. 
 
-Solutions That Save Energy
+**Solutions That Save Energy**
+
 Comfort and sustainability go hand in hand. More and more people are buying pergolas that save energy, particularly those that allow homeowners to control the sun and airflow organically. A Louvered Roof Pergola lets you manage light and shadow exactly, which may help lower the cost of cooling your home in the summer.

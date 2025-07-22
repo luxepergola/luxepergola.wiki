@@ -1,4 +1,4 @@
-`**As the need for multi-purpose outdoor workspaces increases in a variety of industries, pergolas are not an option; they are a part of what is called strategic. The ability to make a choice in favor of American made pergolas guarantees reliability and speed of assistance as well as an increased level of implementation.**`
+_**As the need for multi-purpose outdoor workspaces increases in a variety of industries, pergolas are not an option; they are a part of what is called strategic. The ability to make a choice in favor of American made pergolas guarantees reliability and speed of assistance as well as an increased level of implementation.**_
 
 ![](https://images.wakelet.com/resize?id=QANtcdeX9IAiMc7ep7Dht&w=1600&h=actual&q=85)
 

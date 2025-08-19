@@ -2,7 +2,7 @@ _**Your space won't become too hot or too chilly if you have a good shade struct
 
 _**No matter what the weather is like where you live, good ventilation is essential since it may help you serve more clients. You can achieve that with a shade structure without having to make significant, costly changes to your home.**_
 
-https://files.cdn-files-a.com/uploads/10951866/normal_68a427153b5a3.jpg
+https://miro.medium.com/v2/resize:fit:720/format:webp/1*eaNu55CySbFVzzI6sSWDqw.jpeg
 
 <p>This summer, whether you're thinking about whether to have a cloth shade structure or a permanent roof structure for your house, here are some things to think about. But it should also include features that will keep you comfortable and safe from the sun, such as motorised pergolas Florida.</p>
 <p>Adding a cloth shade structure to your house is a great way to make your outdoor areas more comfortable and secure. Many different types of fabric shade structures can enhance your outdoor spaces, making them seem better and more relaxed.</p>

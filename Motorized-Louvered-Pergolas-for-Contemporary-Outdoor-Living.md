@@ -26,4 +26,5 @@ They open and close on their own when it rains because some have rain detection 
 **The Worth of Investing in A Luxury Pergola**
 
 Motorized pergolas with louvered panels will cost more at first. However, they are worth it. They are composed of durable materials, such as metal. They can withstand inclement weather and need little maintenance. They enhance your home's appearance and increase its worth.
+
 They are a part of your lifestyle in addition to being outdoor furniture. A cozy spot to hang out with friends over dinner, relax after work, or just spend time outside.

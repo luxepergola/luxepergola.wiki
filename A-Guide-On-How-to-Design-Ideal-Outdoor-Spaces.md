@@ -1,6 +1,6 @@
 _**A Motorized Louvered Pergola provides a versatile outdoor room. The Adjustable Louvered Pergola features motorized slats. The slats open and close to regulate sun and rain. It makes it possible for the owner to occupy the space with nearly any weather. The rugged aluminum frame is an excellent addition to any residence.**_
 
-![alt](https://lh3.googleusercontent.com/sitesv/AAzXCkds4k1TbcyAhmpyQH7hTofYPGZQkW_qJnxUKg30JIAlj27UWQv33zplcydK37AdwLBQ0zegQQgV1nTcwiknVSqEiY02HJN07IS3_br9eoRdzbk3BchfJ46teyoeQ4YiCHSt9EpDXHHK6RiPtdbCzNznOcAMOx0A3Uih-cNma_a5PGt5k2Ym7OG8=w1280)
+![alt](https://luxepergola.bcz.com/c/u/hh/tH/Gm4e6q/kvMfE2K8BKC333XsOeGnRbbLRF9riaE_x9t6UucKIWc/imgi_36_IMG_7635-rotated-1.jpg)
 
 A [**Motorized Louvered Pergola**](https://luxepergola.com/) is a contemporary and stylish solution for doing this. A pergola is an outdoor pavilion. It creates shade. The louvered roof consists of numerous slats. The slats have the option to be opened or closed. The motorized aspect makes it simple to control the roof for the owner. It is controlled with a remote. It is an adaptable outdoor area.
 

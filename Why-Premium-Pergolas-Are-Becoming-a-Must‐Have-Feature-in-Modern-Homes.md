@@ -1,6 +1,6 @@
 _**Sustainability is really important to people when they are buying things for their homes. A lot of pergolas are made with materials that are good for the earth, and they use less energy. This is what a lot of homeowners want these days. They want to live in a house, but they also want to be kind to the environment.**_
 
-![alt](https://files.cdn-files-a.com/uploads/10951866/normal_6964c184bea79.jpg)
+![alt](https://luxepergola.notion.site/image/attachment%3A602b3c86-0e95-4840-b4df-d36fe57f1010%3Aimgi_22_Pergola-Manufacturers.jpg?table=block&id=2e6c025b-1e59-80b3-a6ba-cc78774cc973&spaceId=ea9c025b-1e59-8120-8cb6-0003990db23f&width=1420&userId=&cache=v2)
 
 Outdoor living is not about having a patio or a deck anymore. These days, people who own homes want areas outside that are nice to look at and work well for them. They want these areas to be, like the rest of their home, but outside. That is why a lot of people are putting up nice pergolas. A [**Premium Pergola**](https://luxepergola.com/premium-pergolas-decks/) is a thing to have because it looks good and it works well. It is a place for people to hang out, have friends over, and it even makes their property worth more. Premium pergolas are changing the way people think about their spaces.
 
